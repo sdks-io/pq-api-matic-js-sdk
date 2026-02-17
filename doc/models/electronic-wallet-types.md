@@ -1,0 +1,105 @@
+
+# Electronic Wallet Types
+
+Name of the electronic wallet
+
+## Enumeration
+
+`ElectronicWalletTypes`
+
+## Fields
+
+| Name |
+|  --- |
+| `AIRTELMONEY` |
+| `AIRTELTIGOMONEY` |
+| `ALIPAY` |
+| `AMOLE` |
+| `ASTRAPAY` |
+| `AWASHBIRR` |
+| `AYAPAYWALLET` |
+| `BANKILY` |
+| `BIGPAY` |
+| `BILLETBHDWALLET` |
+| `BILLETERAMOVILBANPRO` |
+| `BKASH` |
+| `CBEBIRR` |
+| `CELLPAY` |
+| `COINS` |
+| `DANA` |
+| `DAVIPLATA` |
+| `DIGICELMYCASH` |
+| `DINARAK` |
+| `EASYPAISAWALLET` |
+| `ECOCASH` |
+| `EQUITELMONEY` |
+| `ESEWA` |
+| `EXPRESSUNION` |
+| `EZCASH` |
+| `FDHBANKWALLETS` |
+| `FINJAWALLET` |
+| `GADHA` |
+| `GCASH` |
+| `GOPAY` |
+| `GRABPAY` |
+| `HELLOCASH` |
+| `HORMUUDEVC` |
+| `ICASH` |
+| `ILLICOCASH` |
+| `IMEPAY` |
+| `IMKAS` |
+| `JAZZCASHWALLET` |
+| `KHALTIWALLET` |
+| `LENDMN` |
+| `LINKAJA` |
+| `MPAISA` |
+| `MPESA` |
+| `MCASH` |
+| `MGURUSHMOBILEMONEY` |
+| `MOMO` |
+| `MONCASH` |
+| `MOOVMONEY` |
+| `MORU` |
+| `MOVII` |
+| `MTNGUINEACONAKRY` |
+| `MTNMOBILEMONEY` |
+| `NAMASTEPAY` |
+| `NAYAPAY` |
+| `NEQUI` |
+| `ORANGEMONEY` |
+| `OVO` |
+| `PAYMAYA` |
+| `PAYTREN` |
+| `PRABHUPAY` |
+| `PREMIERWALLET` |
+| `QIWI` |
+| `QPAY` |
+| `SADAPAY` |
+| `SAJILOPAY` |
+| `SHOPEEPAY` |
+| `SMARTCASHAIRTEL` |
+| `TELEBIRR` |
+| `TIGOMONEY` |
+| `TIGOPESA` |
+| `TNGDIGITAL` |
+| `TNMWALLETS` |
+| `TRUEMONEYWALLET` |
+| `UNIPAGO` |
+| `UWALLET` |
+| `VNPAY` |
+| `VNPTPAY` |
+| `VODAFONEMONEY` |
+| `WECHATPAY` |
+| `WINGMONEY` |
+| `YOAPP` |
+| `ZAINCASH` |
+| `ZALOPAY` |
+| `ZAMTELMOBILEMONEY` |
+| `UNDEFINED` |
+
+## Example
+
+```
+AIRTEL_MONEY
+```
+

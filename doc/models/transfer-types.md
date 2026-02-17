@@ -1,0 +1,41 @@
+
+# Transfer Types
+
+[Transfer type](#/rest/models/structures/transfer-type)
+
+## Enumeration
+
+`TransferTypes`
+
+## Fields
+
+| Name |
+|  --- |
+| `ACCOUNTTOACCOUNTTRANSFER` |
+| `BANKTRANSFER` |
+| `BANKTRANSFERRETURN` |
+| `BANKTRANSFERREVERSAL` |
+| `CANCELLEDPAYMENT` |
+| `CARDPURCHASE` |
+| `CARDPURCHASEREFUND` |
+| `CASHWITHDRAWAL` |
+| `DEPOSIT` |
+| `ESCHEATEDFUNDSRETURN` |
+| `FEE` |
+| `FEEREFUND` |
+| `PAPERCHECK` |
+| `PAYMENT` |
+| `PAYMENTRETRACTION` |
+| `PREPAIDCARDLOAD` |
+| `PREPAIDCARDUNLOAD` |
+| `PROVISIONALREFUND` |
+| `SPENDBACK` |
+| `SPENDBACKRETURN` |
+| `ELECTRONICWALLETTRANSFER` |
+
+## Example
+
+```
+ACCOUNT_TO_ACCOUNT_TRANSFER
+```
+
