@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.2",
   "license": "MIT",
   "sideEffects": false,
   "main": "dist/cjs/index.js",
@@ -7,8 +7,7 @@
   "module": "dist/esm/index.js",
   "files": [
     "dist",
-    "src",
-    "test"
+    "src"
   ],
   "engines": {
     "node": ">=14.17.0"
@@ -16,8 +15,6 @@
   "scripts": {
     "build": "rimraf dist && tsc -p tsconfig.esm.json & tsc -p tsconfig.cjs.json",
     "prepare": "rimraf dist && tsc -p tsconfig.esm.json & tsc -p tsconfig.cjs.json",
-    "test": "jest --passWithNoTests",
-    "test:coverage": "jest --coverage --passWithNoTests",
     "lint": "eslint **/*.ts --ignore-path .eslintignore",
     "lint:fix": "eslint **/*.ts --ignore-path .eslintignore --fix"
   },
@@ -37,7 +34,6 @@
     "url": "https://www.payquicker.com"
   },
   "devDependencies": {
-    "@apimatic/test-utilities": "^0.1.2",
     "@types/jest": "^29.4.0",
     "@typescript-eslint/eslint-plugin": "^5.52.0",
     "@typescript-eslint/parser": "^5.52.0",

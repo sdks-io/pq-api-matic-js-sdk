@@ -14,30 +14,14 @@ PayQuicker provides a RESTful API that allows authorized clients to send and rec
 Run the following command from your project directory to install the package from npm:
 
 ```bash
-npm install pq-api-matic-sdk@1.0.0
+npm install pq-api-matic-sdk@1.0.2
 ```
 
-For additional package details, see the [Npm page for the pq-api-matic-sdk@1.0.0 npm](https://www.npmjs.com/package/pq-api-matic-sdk/v/1.0.0).
-
-## Test the SDK
-
-To validate the functionality of this SDK, you can execute all tests located in the `test` directory. This SDK utilizes `Jest` as both the testing framework and test runner.
-
-To run the tests, navigate to the root directory of the SDK and execute the following command:
-
-```bash
-npm run test
-```
-
-Or you can also run tests with coverage report:
-
-```bash
-npm run test:coverage
-```
+For additional package details, see the [Npm page for the pq-api-matic-sdk@1.0.2 npm](https://www.npmjs.com/package/pq-api-matic-sdk/v/1.0.2).
 
 ## Initialize the API Client
 
-**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/client.md)
+**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/client.md)
 
 The following parameters are configurable for the API Client:
 
@@ -46,13 +30,13 @@ The following parameters are configurable for the API Client:
 | xMyPayQuickerVersion | `string` | Date-based API Version specified in the header *required* on all calls.<br>*Default*: `'2026.02.01'` |
 | sandboxInstance | `SandboxInstance` | Sandbox Environments<br>*Default*: `SandboxInstance.Sandbox` |
 | uatInstance | `UatInstance` | UAT Environments<br>*Default*: `UatInstance.Uat1` |
-| environment | [`Environment`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/README.md#environments) | The API environment. <br> **Default: `Environment.Sandbox`** |
+| environment | [`Environment`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/README.md#environments) | The API environment. <br> **Default: `Environment.Sandbox`** |
 | timeout | `number` | Timeout for API calls.<br>*Default*: `0` |
-| httpClientOptions | [`Partial<HttpClientOptions>`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/http-client-options.md) | Stable configurable http client options. |
+| httpClientOptions | [`Partial<HttpClientOptions>`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/http-client-options.md) | Stable configurable http client options. |
 | unstableHttpClientOptions | `any` | Unstable configurable http client options. |
-| logging | [`PartialLoggingOptions`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/partial-logging-options.md) | Logging Configuration to enable logging |
-| serverCredentials | [`ServerCredentials`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/auth/oauth-2-client-credentials-grant.md) | The credential object for server |
-| clientsideCredentials | [`ClientsideCredentials`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/auth/oauth-2-bearer-token.md) | The credential object for clientside |
+| logging | [`PartialLoggingOptions`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/partial-logging-options.md) | Logging Configuration to enable logging |
+| serverCredentials | [`ServerCredentials`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/auth/oauth-2-client-credentials-grant.md) | The credential object for server |
+| clientsideCredentials | [`ClientsideCredentials`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/auth/oauth-2-bearer-token.md) | The credential object for clientside |
 
 The API client can be initialized as follows:
 
@@ -114,7 +98,7 @@ const fileContent = fs.readFileSync(absolutePath, 'utf-8');
 const client = Client.fromJsonConfig(fileContent);
 ```
 
-See the [Configuration-Based Client Initialization](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/configuration-based-client-initialization.md) section for details.
+See the [Configuration-Based Client Initialization](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/configuration-based-client-initialization.md) section for details.
 
 ### Environment-Based Client Initialization
 
@@ -136,7 +120,7 @@ if (fs.existsSync(absolutePath)) {
 const client = Client.fromEnvironment(process.env);
 ```
 
-See the [Environment-Based Client Initialization](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/environment-based-client-initialization.md) section for details.
+See the [Environment-Based Client Initialization](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/environment-based-client-initialization.md) section for details.
 
 ## Environments
 
@@ -155,52 +139,52 @@ The SDK can be configured to use a different environment for making API calls. A
 
 This API uses the following authentication schemes.
 
-* [`server (OAuth 2 Client Credentials Grant)`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/auth/oauth-2-client-credentials-grant.md)
-* [`clientside (OAuth 2 Bearer token)`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/auth/oauth-2-bearer-token.md)
+* [`server (OAuth 2 Client Credentials Grant)`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/auth/oauth-2-client-credentials-grant.md)
+* [`clientside (OAuth 2 Bearer token)`](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/auth/oauth-2-bearer-token.md)
 
 ## List of APIs
 
-* [Agreements](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/agreements.md)
-* [Balances](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/balances.md)
-* [Bank Accounts](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/bank-accounts.md)
-* [Client Side](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/client-side.md)
-* [Compliance](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/compliance.md)
-* [Documents](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/documents.md)
-* [Electronic Wallets](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/electronic-wallets.md)
-* [Events](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/events.md)
-* [Invitations](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/invitations.md)
-* [Jobs](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/jobs.md)
-* [Payments](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/payments.md)
-* [Prepaid Cards](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/prepaid-cards.md)
-* [Program](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/program.md)
-* [Receipts](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/receipts.md)
-* [Spendback](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/spendback.md)
-* [Spendback Refunds](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/spendback-refunds.md)
-* [Statements](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/statements.md)
-* [Transfers](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/transfers.md)
-* [Users](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/users.md)
-* [Webhooks](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/controllers/webhooks.md)
+* [Agreements](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/agreements.md)
+* [Balances](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/balances.md)
+* [Bank Accounts](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/bank-accounts.md)
+* [Client Side](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/client-side.md)
+* [Compliance](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/compliance.md)
+* [Documents](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/documents.md)
+* [Electronic Wallets](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/electronic-wallets.md)
+* [Events](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/events.md)
+* [Invitations](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/invitations.md)
+* [Jobs](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/jobs.md)
+* [Payments](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/payments.md)
+* [Prepaid Cards](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/prepaid-cards.md)
+* [Program](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/program.md)
+* [Receipts](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/receipts.md)
+* [Spendback](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/spendback.md)
+* [Spendback Refunds](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/spendback-refunds.md)
+* [Statements](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/statements.md)
+* [Transfers](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/transfers.md)
+* [Users](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/users.md)
+* [Webhooks](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/controllers/webhooks.md)
 
 ## SDK Infrastructure
 
 ### Configuration
 
-* [HttpClientOptions](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/http-client-options.md)
-* [RetryConfiguration](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/retry-configuration.md)
-* [ProxySettings](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/proxy-settings.md)
-* [Configuration-Based Client Initialization](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/configuration-based-client-initialization.md)
-* [Environment-Based Client Initialization](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/environment-based-client-initialization.md)
-* [PartialLoggingOptions](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/partial-logging-options.md)
-* [PartialRequestLoggingOptions](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/partial-request-logging-options.md)
-* [PartialResponseLoggingOptions](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/partial-response-logging-options.md)
-* [LoggerInterface](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/logger-interface.md)
+* [HttpClientOptions](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/http-client-options.md)
+* [RetryConfiguration](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/retry-configuration.md)
+* [ProxySettings](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/proxy-settings.md)
+* [Configuration-Based Client Initialization](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/configuration-based-client-initialization.md)
+* [Environment-Based Client Initialization](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/environment-based-client-initialization.md)
+* [PartialLoggingOptions](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/partial-logging-options.md)
+* [PartialRequestLoggingOptions](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/partial-request-logging-options.md)
+* [PartialResponseLoggingOptions](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/partial-response-logging-options.md)
+* [LoggerInterface](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/logger-interface.md)
 
 ### HTTP
 
-* [HttpRequest](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/http-request.md)
+* [HttpRequest](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/http-request.md)
 
 ### Utilities
 
-* [ApiResponse](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/api-response.md)
-* [ApiError](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.0/doc/api-error.md)
+* [ApiResponse](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/api-response.md)
+* [ApiError](https://www.github.com/sdks-io/pq-api-matic-js-sdk/tree/1.0.2/doc/api-error.md)
 
